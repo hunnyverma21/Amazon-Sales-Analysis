@@ -1,0 +1,501 @@
+Order_ID,Order_Date,Customer_ID,Product_Name,Category,Quantity,Unit_Price,Discount_Percent,Sales_Amount,State,Payment_Method,Order_Status
+AMZ100001,2025-01-01,CUST1103,Jacket,Clothing,3,2817.04,20,6760.9,Telangana,Debit Card,Delivered
+AMZ100002,2025-01-01,CUST1150,Self Help Book,Books,4,300.01,10,1080.04,Gujarat,Credit Card,Shipped
+AMZ100003,2025-01-02,CUST1022,Mixer Grinder,Home & Kitchen,5,3800.52,5,18052.47,Tamil Nadu,UPI,Delivered
+AMZ100004,2025-01-03,CUST1051,Mixer Grinder,Home & Kitchen,4,2356.58,25,7069.74,Uttar Pradesh,Net Banking,Delivered
+AMZ100005,2025-01-03,CUST1018,Self Help Book,Books,3,864.32,0,2592.96,Maharashtra,UPI,Returned
+AMZ100006,2025-01-04,CUST1084,Coffee Maker,Home & Kitchen,1,341.81,5,324.72,Uttar Pradesh,Net Banking,Delivered
+AMZ100007,2025-01-05,CUST1002,Python Programming,Books,4,341.35,15,1160.59,Karnataka,Credit Card,Delivered
+AMZ100008,2025-01-06,CUST1014,Shampoo,Beauty,2,1206.92,5,2293.15,West Bengal,Net Banking,Delivered
+AMZ100009,2025-01-06,CUST1124,Hair Serum,Beauty,2,1418.28,5,2694.73,Tamil Nadu,Cash on Delivery,Shipped
+AMZ100010,2025-01-07,CUST1136,Wireless Earbuds,Electronics,1,6246.28,15,5309.34,West Bengal,Debit Card,Delivered
+AMZ100011,2025-01-08,CUST1041,Machine Learning,Books,1,786.26,5,746.95,Uttar Pradesh,UPI,Delivered
+AMZ100012,2025-01-09,CUST1035,Air Fryer,Home & Kitchen,5,4445.24,25,16669.65,Rajasthan,Debit Card,Delivered
+AMZ100013,2025-01-09,CUST1142,Python Programming,Books,5,739.34,30,2587.69,Uttar Pradesh,Debit Card,Delivered
+AMZ100014,2025-01-10,CUST1096,Coffee Maker,Home & Kitchen,4,870.38,30,2437.06,Uttar Pradesh,UPI,Delivered
+AMZ100015,2025-01-11,CUST1036,Jacket,Clothing,5,2073.51,20,8294.04,Uttar Pradesh,Debit Card,Delivered
+AMZ100016,2025-01-11,CUST1134,Jeans,Clothing,2,2905.17,0,5810.34,Maharashtra,Debit Card,Delivered
+AMZ100017,2025-01-12,CUST1121,T-Shirt,Clothing,1,1243.61,10,1119.25,Maharashtra,Cash on Delivery,Cancelled
+AMZ100018,2025-01-13,CUST1059,Python Programming,Books,5,877.06,5,4166.04,Karnataka,UPI,Delivered
+AMZ100019,2025-01-14,CUST1130,Smart Watch,Electronics,4,2200.95,30,6162.66,Delhi,UPI,Delivered
+AMZ100020,2025-01-14,CUST1054,Bluetooth Speaker,Electronics,1,7819.94,15,6646.95,Uttar Pradesh,Cash on Delivery,Delivered
+AMZ100021,2025-01-15,CUST1068,Bluetooth Speaker,Electronics,2,4388.2,5,8337.58,Uttar Pradesh,Debit Card,Delivered
+AMZ100022,2025-01-16,CUST1139,USB Cable,Electronics,4,7872.36,25,23617.08,Rajasthan,UPI,Delivered
+AMZ100023,2025-01-17,CUST1147,Body Lotion,Beauty,4,916.0,15,3114.4,Telangana,Debit Card,Shipped
+AMZ100024,2025-01-17,CUST1082,Sports Shoes,Clothing,1,2541.91,30,1779.34,West Bengal,UPI,Delivered
+AMZ100025,2025-01-18,CUST1042,Wireless Earbuds,Electronics,2,7420.14,25,11130.21,Delhi,Net Banking,Delivered
+AMZ100026,2025-01-19,CUST1048,Power Bank,Electronics,4,2308.38,0,9233.52,Gujarat,Cash on Delivery,Cancelled
+AMZ100027,2025-01-19,CUST1148,Wireless Earbuds,Electronics,3,5692.76,10,15370.45,West Bengal,UPI,Delivered
+AMZ100028,2025-01-20,CUST1112,Python Programming,Books,4,1093.48,15,3717.83,Tamil Nadu,Debit Card,Returned
+AMZ100029,2025-01-21,CUST1068,Coffee Maker,Home & Kitchen,2,4228.4,20,6765.44,Rajasthan,Cash on Delivery,Delivered
+AMZ100030,2025-01-22,CUST1115,Python Programming,Books,1,719.67,10,647.7,Karnataka,Cash on Delivery,Delivered
+AMZ100031,2025-01-22,CUST1028,Machine Learning,Books,2,517.58,0,1035.16,Rajasthan,Cash on Delivery,Delivered
+AMZ100032,2025-01-23,CUST1046,Business Strategy,Books,3,956.98,0,2870.94,Gujarat,Debit Card,Shipped
+AMZ100033,2025-01-24,CUST1099,Hair Serum,Beauty,1,1449.0,30,1014.3,Rajasthan,Net Banking,Delivered
+AMZ100034,2025-01-25,CUST1054,Face Wash,Beauty,3,548.31,0,1644.93,Telangana,Debit Card,Delivered
+AMZ100035,2025-01-25,CUST1017,Coffee Maker,Home & Kitchen,3,1947.92,5,5551.57,West Bengal,UPI,Delivered
+AMZ100036,2025-01-26,CUST1013,Shampoo,Beauty,2,2053.77,0,4107.54,Telangana,UPI,Delivered
+AMZ100037,2025-01-27,CUST1092,T-Shirt,Clothing,4,3148.51,30,8815.83,Haryana,Credit Card,Delivered
+AMZ100038,2025-01-27,CUST1150,Python Programming,Books,2,719.78,20,1151.65,Telangana,Credit Card,Delivered
+AMZ100039,2025-01-28,CUST1008,Jeans,Clothing,3,793.89,0,2381.67,Gujarat,Net Banking,Delivered
+AMZ100040,2025-01-29,CUST1047,Perfume,Beauty,5,606.79,25,2275.46,Delhi,Net Banking,Delivered
+AMZ100041,2025-01-30,CUST1120,Mixer Grinder,Home & Kitchen,2,2107.0,0,4214.0,Delhi,Net Banking,Shipped
+AMZ100042,2025-01-30,CUST1127,Storage Box,Home & Kitchen,2,5785.23,30,8099.32,Tamil Nadu,Net Banking,Delivered
+AMZ100043,2025-01-31,CUST1118,Coffee Maker,Home & Kitchen,1,2793.53,25,2095.15,Tamil Nadu,Cash on Delivery,Delivered
+AMZ100044,2025-02-01,CUST1144,Hair Serum,Beauty,5,1136.06,15,4828.26,Delhi,Cash on Delivery,Delivered
+AMZ100045,2025-02-02,CUST1144,Perfume,Beauty,5,371.27,25,1392.26,Telangana,Credit Card,Delivered
+AMZ100046,2025-02-02,CUST1069,T-Shirt,Clothing,5,1635.36,5,7767.96,Maharashtra,Credit Card,Delivered
+AMZ100047,2025-02-03,CUST1069,Coffee Maker,Home & Kitchen,3,3143.03,0,9429.09,Maharashtra,Credit Card,Delivered
+AMZ100048,2025-02-04,CUST1033,Business Strategy,Books,4,557.58,15,1895.77,Rajasthan,Cash on Delivery,Delivered
+AMZ100049,2025-02-05,CUST1043,Perfume,Beauty,3,2078.0,5,5922.3,Haryana,Cash on Delivery,Delivered
+AMZ100050,2025-02-05,CUST1090,Python Programming,Books,2,484.92,5,921.35,Haryana,Debit Card,Delivered
+AMZ100051,2025-02-06,CUST1120,Jeans,Clothing,5,1479.84,10,6659.28,Maharashtra,UPI,Shipped
+AMZ100052,2025-02-07,CUST1099,Power Bank,Electronics,2,3560.73,10,6409.31,Maharashtra,Credit Card,Delivered
+AMZ100053,2025-02-07,CUST1099,Perfume,Beauty,1,1747.64,30,1223.35,Tamil Nadu,UPI,Delivered
+AMZ100054,2025-02-08,CUST1100,T-Shirt,Clothing,5,3176.12,0,15880.6,Tamil Nadu,Debit Card,Delivered
+AMZ100055,2025-02-09,CUST1069,Sports Shoes,Clothing,3,1928.38,20,4628.11,Delhi,Net Banking,Delivered
+AMZ100056,2025-02-10,CUST1039,Self Help Book,Books,4,1143.5,0,4574.0,Gujarat,Credit Card,Returned
+AMZ100057,2025-02-10,CUST1075,Storage Box,Home & Kitchen,3,5354.3,10,14456.61,Haryana,Net Banking,Delivered
+AMZ100058,2025-02-11,CUST1141,Mixer Grinder,Home & Kitchen,1,831.46,30,582.02,West Bengal,Credit Card,Delivered
+AMZ100059,2025-02-12,CUST1083,Data Analytics,Books,2,235.42,20,376.67,West Bengal,Cash on Delivery,Delivered
+AMZ100060,2025-02-13,CUST1070,T-Shirt,Clothing,1,2234.86,15,1899.63,Delhi,Cash on Delivery,Delivered
+AMZ100061,2025-02-13,CUST1141,Data Analytics,Books,2,496.77,25,745.16,Haryana,Net Banking,Delivered
+AMZ100062,2025-02-14,CUST1001,Sports Shoes,Clothing,5,2950.65,30,10327.27,Delhi,Cash on Delivery,Delivered
+AMZ100063,2025-02-15,CUST1117,Power Bank,Electronics,1,938.26,0,938.26,Karnataka,Credit Card,Delivered
+AMZ100064,2025-02-15,CUST1147,Hair Serum,Beauty,5,251.99,20,1007.96,Maharashtra,UPI,Delivered
+AMZ100065,2025-02-16,CUST1003,Wireless Earbuds,Electronics,1,5132.2,25,3849.15,Uttar Pradesh,UPI,Cancelled
+AMZ100066,2025-02-17,CUST1092,Mixer Grinder,Home & Kitchen,4,2180.05,5,8284.19,Maharashtra,Credit Card,Delivered
+AMZ100067,2025-02-18,CUST1145,Jeans,Clothing,4,640.98,0,2563.92,Tamil Nadu,UPI,Delivered
+AMZ100068,2025-02-18,CUST1134,Perfume,Beauty,5,462.99,10,2083.45,Haryana,Debit Card,Shipped
+AMZ100069,2025-02-19,CUST1109,Smart Watch,Electronics,2,7482.01,5,14215.82,Gujarat,UPI,Shipped
+AMZ100070,2025-02-20,CUST1086,Air Fryer,Home & Kitchen,3,3666.25,30,7699.13,Rajasthan,Cash on Delivery,Delivered
+AMZ100071,2025-02-21,CUST1006,Bluetooth Speaker,Electronics,1,405.27,30,283.69,Rajasthan,Cash on Delivery,Returned
+AMZ100072,2025-02-21,CUST1083,Self Help Book,Books,5,912.43,5,4334.04,Rajasthan,Cash on Delivery,Delivered
+AMZ100073,2025-02-22,CUST1113,Bluetooth Speaker,Electronics,5,4967.54,25,18628.28,West Bengal,Credit Card,Delivered
+AMZ100074,2025-02-23,CUST1123,Coffee Maker,Home & Kitchen,2,2988.21,10,5378.78,Haryana,Net Banking,Shipped
+AMZ100075,2025-02-23,CUST1047,Jacket,Clothing,3,1650.8,30,3466.68,Uttar Pradesh,Cash on Delivery,Delivered
+AMZ100076,2025-02-24,CUST1038,Electric Kettle,Home & Kitchen,3,5443.12,15,13879.96,Haryana,Credit Card,Delivered
+AMZ100077,2025-02-25,CUST1079,Machine Learning,Books,2,515.67,25,773.51,Uttar Pradesh,Credit Card,Cancelled
+AMZ100078,2025-02-26,CUST1074,Hair Serum,Beauty,4,1229.46,0,4917.84,Rajasthan,Net Banking,Delivered
+AMZ100079,2025-02-26,CUST1043,Shampoo,Beauty,5,966.42,25,3624.08,Delhi,UPI,Delivered
+AMZ100080,2025-02-27,CUST1096,Business Strategy,Books,4,512.95,10,1846.62,Delhi,Debit Card,Delivered
+AMZ100081,2025-02-28,CUST1005,Storage Box,Home & Kitchen,2,1537.13,20,2459.41,Haryana,Net Banking,Delivered
+AMZ100082,2025-03-01,CUST1046,Face Wash,Beauty,5,1232.83,5,5855.94,Haryana,UPI,Delivered
+AMZ100083,2025-03-01,CUST1121,Body Lotion,Beauty,1,366.88,30,256.82,Karnataka,Debit Card,Returned
+AMZ100084,2025-03-02,CUST1099,Face Wash,Beauty,2,2190.51,0,4381.02,Maharashtra,Credit Card,Shipped
+AMZ100085,2025-03-03,CUST1007,Storage Box,Home & Kitchen,2,460.93,10,829.67,Delhi,Debit Card,Delivered
+AMZ100086,2025-03-04,CUST1015,Shampoo,Beauty,2,982.24,10,1768.03,Tamil Nadu,Cash on Delivery,Delivered
+AMZ100087,2025-03-04,CUST1145,Wireless Earbuds,Electronics,2,4422.08,0,8844.16,Maharashtra,UPI,Delivered
+AMZ100088,2025-03-05,CUST1111,Python Programming,Books,5,653.56,15,2777.63,Karnataka,Credit Card,Delivered
+AMZ100089,2025-03-06,CUST1006,Power Bank,Electronics,3,3216.55,20,7719.72,Maharashtra,Credit Card,Delivered
+AMZ100090,2025-03-06,CUST1033,Machine Learning,Books,5,496.87,0,2484.35,Gujarat,Cash on Delivery,Delivered
+AMZ100091,2025-03-07,CUST1031,Hoodie,Clothing,1,648.72,10,583.85,West Bengal,Cash on Delivery,Returned
+AMZ100092,2025-03-08,CUST1134,Mixer Grinder,Home & Kitchen,4,5525.02,30,15470.06,Karnataka,UPI,Delivered
+AMZ100093,2025-03-09,CUST1044,Python Programming,Books,2,734.6,5,1395.74,Gujarat,Credit Card,Delivered
+AMZ100094,2025-03-09,CUST1047,Business Strategy,Books,1,923.06,15,784.6,Rajasthan,Credit Card,Shipped
+AMZ100095,2025-03-10,CUST1134,Body Lotion,Beauty,4,903.51,10,3252.64,Haryana,Credit Card,Delivered
+AMZ100096,2025-03-11,CUST1084,Mixer Grinder,Home & Kitchen,2,2103.53,5,3996.71,Rajasthan,Cash on Delivery,Delivered
+AMZ100097,2025-03-12,CUST1069,Bluetooth Speaker,Electronics,3,2986.29,0,8958.87,Haryana,Cash on Delivery,Shipped
+AMZ100098,2025-03-12,CUST1040,Smart Watch,Electronics,4,3220.06,0,12880.24,Karnataka,Net Banking,Cancelled
+AMZ100099,2025-03-13,CUST1035,Python Programming,Books,5,361.71,25,1356.41,Gujarat,Cash on Delivery,Shipped
+AMZ100100,2025-03-14,CUST1089,Data Analytics,Books,4,482.01,5,1831.64,Haryana,Debit Card,Delivered
+AMZ100101,2025-03-14,CUST1053,Wireless Earbuds,Electronics,1,3036.29,30,2125.4,West Bengal,Debit Card,Delivered
+AMZ100102,2025-03-15,CUST1111,Machine Learning,Books,2,296.24,30,414.74,Rajasthan,Net Banking,Shipped
+AMZ100103,2025-03-16,CUST1033,Business Strategy,Books,5,309.26,0,1546.3,Maharashtra,Credit Card,Shipped
+AMZ100104,2025-03-17,CUST1047,Data Analytics,Books,1,258.06,20,206.45,Maharashtra,Cash on Delivery,Delivered
+AMZ100105,2025-03-17,CUST1130,Hair Serum,Beauty,5,688.74,15,2927.15,Delhi,Debit Card,Delivered
+AMZ100106,2025-03-18,CUST1074,Electric Kettle,Home & Kitchen,3,2237.75,10,6041.93,West Bengal,Credit Card,Returned
+AMZ100107,2025-03-19,CUST1111,Jeans,Clothing,5,831.26,5,3948.48,West Bengal,Net Banking,Delivered
+AMZ100108,2025-03-20,CUST1072,Sports Shoes,Clothing,4,2849.26,20,9117.63,Telangana,UPI,Delivered
+AMZ100109,2025-03-20,CUST1011,Air Fryer,Home & Kitchen,3,4484.55,0,13453.65,Uttar Pradesh,UPI,Delivered
+AMZ100110,2025-03-21,CUST1001,Shampoo,Beauty,4,442.96,0,1771.84,Karnataka,Debit Card,Delivered
+AMZ100111,2025-03-22,CUST1057,Face Wash,Beauty,5,937.71,15,3985.27,Gujarat,Credit Card,Delivered
+AMZ100112,2025-03-22,CUST1135,T-Shirt,Clothing,2,3251.55,5,6177.95,Haryana,Debit Card,Shipped
+AMZ100113,2025-03-23,CUST1025,Bluetooth Speaker,Electronics,3,3783.78,10,10216.21,Uttar Pradesh,Net Banking,Delivered
+AMZ100114,2025-03-24,CUST1114,Wireless Earbuds,Electronics,5,4770.53,25,17889.49,Gujarat,UPI,Delivered
+AMZ100115,2025-03-25,CUST1063,T-Shirt,Clothing,1,2127.65,25,1595.74,West Bengal,UPI,Delivered
+AMZ100116,2025-03-25,CUST1032,Body Lotion,Beauty,3,2029.49,25,4566.35,Rajasthan,Cash on Delivery,Delivered
+AMZ100117,2025-03-26,CUST1113,Data Analytics,Books,1,964.3,30,675.01,Haryana,Debit Card,Delivered
+AMZ100118,2025-03-27,CUST1110,USB Cable,Electronics,3,3174.48,5,9047.27,Haryana,Net Banking,Shipped
+AMZ100119,2025-03-28,CUST1067,Jeans,Clothing,5,1664.75,0,8323.75,West Bengal,Debit Card,Delivered
+AMZ100120,2025-03-28,CUST1008,USB Cable,Electronics,3,7133.45,15,18190.3,Haryana,Debit Card,Delivered
+AMZ100121,2025-03-29,CUST1142,Business Strategy,Books,4,851.49,20,2724.77,Uttar Pradesh,Credit Card,Delivered
+AMZ100122,2025-03-30,CUST1036,USB Cable,Electronics,3,1245.38,10,3362.53,Haryana,Credit Card,Cancelled
+AMZ100123,2025-03-30,CUST1119,Perfume,Beauty,3,759.65,5,2165.0,Maharashtra,Cash on Delivery,Delivered
+AMZ100124,2025-03-31,CUST1086,Smart Watch,Electronics,5,2567.39,15,10911.41,West Bengal,UPI,Cancelled
+AMZ100125,2025-04-01,CUST1009,Python Programming,Books,2,173.59,25,260.38,West Bengal,Credit Card,Delivered
+AMZ100126,2025-04-02,CUST1109,Bluetooth Speaker,Electronics,4,1318.53,20,4219.3,Haryana,Cash on Delivery,Delivered
+AMZ100127,2025-04-02,CUST1034,Storage Box,Home & Kitchen,2,3564.97,25,5347.46,Rajasthan,Cash on Delivery,Delivered
+AMZ100128,2025-04-03,CUST1027,Mixer Grinder,Home & Kitchen,5,313.23,20,1252.92,Tamil Nadu,Debit Card,Delivered
+AMZ100129,2025-04-04,CUST1145,Jacket,Clothing,1,1932.25,5,1835.64,Telangana,Cash on Delivery,Delivered
+AMZ100130,2025-04-05,CUST1051,Coffee Maker,Home & Kitchen,4,5762.11,0,23048.44,Gujarat,Net Banking,Shipped
+AMZ100131,2025-04-05,CUST1113,Hair Serum,Beauty,3,828.43,15,2112.5,Uttar Pradesh,Debit Card,Returned
+AMZ100132,2025-04-06,CUST1081,Face Wash,Beauty,2,223.28,15,379.58,Haryana,UPI,Shipped
+AMZ100133,2025-04-07,CUST1061,Face Wash,Beauty,1,976.12,0,976.12,West Bengal,Credit Card,Delivered
+AMZ100134,2025-04-08,CUST1102,Machine Learning,Books,2,989.39,15,1681.96,Haryana,Net Banking,Delivered
+AMZ100135,2025-04-08,CUST1074,Hoodie,Clothing,3,3382.51,0,10147.53,Tamil Nadu,UPI,Delivered
+AMZ100136,2025-04-09,CUST1025,Self Help Book,Books,1,841.72,25,631.29,Haryana,UPI,Delivered
+AMZ100137,2025-04-10,CUST1032,Data Analytics,Books,1,1141.26,30,798.88,Telangana,UPI,Delivered
+AMZ100138,2025-04-10,CUST1072,Shampoo,Beauty,5,1867.91,10,8405.59,Haryana,Debit Card,Returned
+AMZ100139,2025-04-11,CUST1103,Mixer Grinder,Home & Kitchen,3,2084.83,5,5941.77,Rajasthan,Debit Card,Delivered
+AMZ100140,2025-04-12,CUST1108,Shampoo,Beauty,3,1786.28,5,5090.9,Uttar Pradesh,UPI,Delivered
+AMZ100141,2025-04-13,CUST1108,USB Cable,Electronics,2,4305.29,20,6888.46,Haryana,Debit Card,Cancelled
+AMZ100142,2025-04-13,CUST1123,Self Help Book,Books,5,553.16,10,2489.22,Uttar Pradesh,Net Banking,Delivered
+AMZ100143,2025-04-14,CUST1121,USB Cable,Electronics,5,3994.32,15,16975.86,Telangana,UPI,Delivered
+AMZ100144,2025-04-15,CUST1142,Jacket,Clothing,1,1140.21,10,1026.19,West Bengal,Credit Card,Delivered
+AMZ100145,2025-04-16,CUST1073,Face Wash,Beauty,1,2289.3,30,1602.51,Rajasthan,UPI,Delivered
+AMZ100146,2025-04-16,CUST1124,Hoodie,Clothing,2,2873.77,20,4598.03,Karnataka,Debit Card,Cancelled
+AMZ100147,2025-04-17,CUST1093,Air Fryer,Home & Kitchen,4,623.67,15,2120.48,Karnataka,Cash on Delivery,Shipped
+AMZ100148,2025-04-18,CUST1003,Electric Kettle,Home & Kitchen,2,2458.52,0,4917.04,West Bengal,Cash on Delivery,Delivered
+AMZ100149,2025-04-18,CUST1061,Wireless Earbuds,Electronics,3,4899.01,0,14697.03,Telangana,Debit Card,Shipped
+AMZ100150,2025-04-19,CUST1089,Bluetooth Speaker,Electronics,3,2028.19,20,4867.66,Tamil Nadu,Net Banking,Delivered
+AMZ100151,2025-04-20,CUST1029,Electric Kettle,Home & Kitchen,1,2499.23,10,2249.31,Tamil Nadu,Debit Card,Returned
+AMZ100152,2025-04-21,CUST1005,Jeans,Clothing,1,1420.06,0,1420.06,Haryana,Net Banking,Delivered
+AMZ100153,2025-04-21,CUST1060,Self Help Book,Books,2,709.23,20,1134.77,Gujarat,Cash on Delivery,Cancelled
+AMZ100154,2025-04-22,CUST1040,Hair Serum,Beauty,3,2088.0,5,5950.8,Rajasthan,Debit Card,Cancelled
+AMZ100155,2025-04-23,CUST1013,T-Shirt,Clothing,3,3088.61,0,9265.83,Tamil Nadu,Cash on Delivery,Delivered
+AMZ100156,2025-04-24,CUST1031,Business Strategy,Books,5,1074.91,5,5105.82,Uttar Pradesh,Credit Card,Delivered
+AMZ100157,2025-04-24,CUST1077,Self Help Book,Books,2,1008.87,25,1513.3,Uttar Pradesh,Credit Card,Delivered
+AMZ100158,2025-04-25,CUST1098,Python Programming,Books,1,813.4,30,569.38,West Bengal,Cash on Delivery,Shipped
+AMZ100159,2025-04-26,CUST1060,Data Analytics,Books,1,1161.14,30,812.8,Gujarat,Cash on Delivery,Shipped
+AMZ100160,2025-04-26,CUST1012,Sports Shoes,Clothing,2,3336.62,0,6673.24,Karnataka,UPI,Delivered
+AMZ100161,2025-04-27,CUST1029,Smart Watch,Electronics,3,6863.59,25,15443.08,Maharashtra,Debit Card,Delivered
+AMZ100162,2025-04-28,CUST1111,Perfume,Beauty,5,201.99,25,757.46,Delhi,Debit Card,Delivered
+AMZ100163,2025-04-29,CUST1099,Coffee Maker,Home & Kitchen,2,5983.47,0,11966.94,Tamil Nadu,Cash on Delivery,Delivered
+AMZ100164,2025-04-29,CUST1081,Jeans,Clothing,4,2428.98,10,8744.33,West Bengal,Net Banking,Shipped
+AMZ100165,2025-04-30,CUST1131,Body Lotion,Beauty,4,1084.35,0,4337.4,Rajasthan,Credit Card,Cancelled
+AMZ100166,2025-05-01,CUST1024,Storage Box,Home & Kitchen,3,429.02,0,1287.06,Haryana,Net Banking,Delivered
+AMZ100167,2025-05-02,CUST1027,T-Shirt,Clothing,1,682.61,30,477.83,Haryana,Net Banking,Delivered
+AMZ100168,2025-05-02,CUST1131,Perfume,Beauty,5,2292.81,5,10890.85,Maharashtra,UPI,Delivered
+AMZ100169,2025-05-03,CUST1063,Power Bank,Electronics,4,3613.36,25,10840.08,Karnataka,Cash on Delivery,Delivered
+AMZ100170,2025-05-04,CUST1064,Self Help Book,Books,1,162.2,5,154.09,Haryana,Debit Card,Delivered
+AMZ100171,2025-05-05,CUST1088,Power Bank,Electronics,1,605.06,25,453.8,Tamil Nadu,UPI,Delivered
+AMZ100172,2025-05-05,CUST1097,Sports Shoes,Clothing,1,2134.91,5,2028.16,Haryana,UPI,Delivered
+AMZ100173,2025-05-06,CUST1103,Face Wash,Beauty,5,334.66,25,1254.97,Haryana,Credit Card,Delivered
+AMZ100174,2025-05-07,CUST1104,Coffee Maker,Home & Kitchen,2,1213.02,0,2426.04,Delhi,Debit Card,Delivered
+AMZ100175,2025-05-07,CUST1092,Wireless Earbuds,Electronics,2,7501.05,5,14252.0,Maharashtra,Debit Card,Delivered
+AMZ100176,2025-05-08,CUST1127,Business Strategy,Books,4,777.35,25,2332.05,Delhi,UPI,Delivered
+AMZ100177,2025-05-09,CUST1025,Data Analytics,Books,4,409.46,20,1310.27,Delhi,Credit Card,Delivered
+AMZ100178,2025-05-10,CUST1032,Jacket,Clothing,5,2848.07,30,9968.25,Delhi,Net Banking,Delivered
+AMZ100179,2025-05-10,CUST1059,Electric Kettle,Home & Kitchen,5,5978.92,0,29894.6,Delhi,Net Banking,Delivered
+AMZ100180,2025-05-11,CUST1097,Self Help Book,Books,5,589.32,30,2062.62,Uttar Pradesh,Net Banking,Delivered
+AMZ100181,2025-05-12,CUST1004,Shampoo,Beauty,5,2138.68,20,8554.72,Maharashtra,Net Banking,Delivered
+AMZ100182,2025-05-13,CUST1098,Bluetooth Speaker,Electronics,1,3677.34,20,2941.87,Maharashtra,Credit Card,Delivered
+AMZ100183,2025-05-13,CUST1125,Jeans,Clothing,3,2236.29,25,5031.65,Delhi,Cash on Delivery,Delivered
+AMZ100184,2025-05-14,CUST1087,Face Wash,Beauty,3,1973.6,15,5032.68,Telangana,Net Banking,Delivered
+AMZ100185,2025-05-15,CUST1062,Storage Box,Home & Kitchen,5,647.51,0,3237.55,Karnataka,Net Banking,Delivered
+AMZ100186,2025-05-15,CUST1123,Power Bank,Electronics,2,1033.51,0,2067.02,Tamil Nadu,UPI,Delivered
+AMZ100187,2025-05-16,CUST1045,Self Help Book,Books,5,491.45,15,2088.66,Uttar Pradesh,Debit Card,Cancelled
+AMZ100188,2025-05-17,CUST1001,Storage Box,Home & Kitchen,2,4098.99,0,8197.98,Gujarat,Net Banking,Delivered
+AMZ100189,2025-05-18,CUST1028,T-Shirt,Clothing,1,917.83,15,780.16,Tamil Nadu,Debit Card,Shipped
+AMZ100190,2025-05-18,CUST1056,Perfume,Beauty,5,1987.21,15,8445.64,Karnataka,Net Banking,Delivered
+AMZ100191,2025-05-19,CUST1020,Jeans,Clothing,2,781.21,20,1249.94,Telangana,Cash on Delivery,Delivered
+AMZ100192,2025-05-20,CUST1012,Self Help Book,Books,5,242.98,0,1214.9,Telangana,Net Banking,Returned
+AMZ100193,2025-05-21,CUST1039,Machine Learning,Books,2,489.29,20,782.86,West Bengal,Debit Card,Delivered
+AMZ100194,2025-05-21,CUST1124,Sports Shoes,Clothing,5,844.98,5,4013.66,Uttar Pradesh,Credit Card,Delivered
+AMZ100195,2025-05-22,CUST1114,Hair Serum,Beauty,2,1704.84,30,2386.78,Haryana,UPI,Shipped
+AMZ100196,2025-05-23,CUST1033,Power Bank,Electronics,3,7468.3,25,16803.68,Rajasthan,Debit Card,Returned
+AMZ100197,2025-05-23,CUST1063,Hair Serum,Beauty,1,400.49,15,340.42,Tamil Nadu,UPI,Delivered
+AMZ100198,2025-05-24,CUST1068,Face Wash,Beauty,5,1482.49,0,7412.45,Haryana,Cash on Delivery,Shipped
+AMZ100199,2025-05-25,CUST1023,Hoodie,Clothing,2,2763.08,0,5526.16,Delhi,Cash on Delivery,Shipped
+AMZ100200,2025-05-26,CUST1143,USB Cable,Electronics,1,3121.75,30,2185.23,Gujarat,Debit Card,Delivered
+AMZ100201,2025-05-26,CUST1102,Wireless Earbuds,Electronics,1,4501.79,10,4051.61,Telangana,Debit Card,Delivered
+AMZ100202,2025-05-27,CUST1072,Coffee Maker,Home & Kitchen,1,2433.77,5,2312.08,Haryana,Net Banking,Delivered
+AMZ100203,2025-05-28,CUST1044,Air Fryer,Home & Kitchen,4,1106.7,20,3541.44,Maharashtra,Debit Card,Shipped
+AMZ100204,2025-05-29,CUST1107,Mixer Grinder,Home & Kitchen,3,3247.1,20,7793.04,Uttar Pradesh,Cash on Delivery,Cancelled
+AMZ100205,2025-05-29,CUST1021,Power Bank,Electronics,3,3226.57,15,8227.75,Karnataka,Debit Card,Delivered
+AMZ100206,2025-05-30,CUST1035,Perfume,Beauty,5,819.45,10,3687.53,West Bengal,Credit Card,Delivered
+AMZ100207,2025-05-31,CUST1089,Coffee Maker,Home & Kitchen,1,5866.17,5,5572.86,Uttar Pradesh,Net Banking,Delivered
+AMZ100208,2025-05-31,CUST1084,Face Wash,Beauty,2,585.29,15,994.99,Maharashtra,UPI,Delivered
+AMZ100209,2025-06-01,CUST1118,Shampoo,Beauty,3,156.07,25,351.16,Gujarat,Net Banking,Delivered
+AMZ100210,2025-06-02,CUST1072,Smart Watch,Electronics,2,3077.95,5,5848.1,West Bengal,UPI,Delivered
+AMZ100211,2025-06-03,CUST1060,Perfume,Beauty,2,1870.1,15,3179.17,Uttar Pradesh,Credit Card,Shipped
+AMZ100212,2025-06-03,CUST1069,Business Strategy,Books,2,624.36,5,1186.28,Rajasthan,Debit Card,Cancelled
+AMZ100213,2025-06-04,CUST1143,USB Cable,Electronics,1,1674.03,20,1339.22,Delhi,Net Banking,Delivered
+AMZ100214,2025-06-05,CUST1002,Data Analytics,Books,1,560.45,20,448.36,Delhi,Cash on Delivery,Delivered
+AMZ100215,2025-06-06,CUST1024,Storage Box,Home & Kitchen,1,4231.51,30,2962.06,Delhi,Net Banking,Shipped
+AMZ100216,2025-06-06,CUST1131,Storage Box,Home & Kitchen,4,742.53,0,2970.12,Tamil Nadu,UPI,Delivered
+AMZ100217,2025-06-07,CUST1005,Power Bank,Electronics,5,4296.76,5,20409.61,Gujarat,Credit Card,Delivered
+AMZ100218,2025-06-08,CUST1130,Jacket,Clothing,2,1432.31,25,2148.46,Uttar Pradesh,Net Banking,Delivered
+AMZ100219,2025-06-09,CUST1008,Bluetooth Speaker,Electronics,2,3736.91,15,6352.75,Karnataka,Net Banking,Delivered
+AMZ100220,2025-06-09,CUST1055,Hair Serum,Beauty,5,1771.51,0,8857.55,Telangana,UPI,Shipped
+AMZ100221,2025-06-10,CUST1144,T-Shirt,Clothing,4,3441.83,10,12390.59,Uttar Pradesh,Net Banking,Returned
+AMZ100222,2025-06-11,CUST1149,Perfume,Beauty,4,722.59,25,2167.77,Maharashtra,Credit Card,Shipped
+AMZ100223,2025-06-11,CUST1142,USB Cable,Electronics,4,6321.62,5,24022.16,Maharashtra,UPI,Delivered
+AMZ100224,2025-06-12,CUST1075,Shampoo,Beauty,1,355.96,10,320.36,Delhi,Net Banking,Delivered
+AMZ100225,2025-06-13,CUST1150,Mixer Grinder,Home & Kitchen,2,3215.16,10,5787.29,Karnataka,Net Banking,Cancelled
+AMZ100226,2025-06-14,CUST1035,Mixer Grinder,Home & Kitchen,1,919.11,5,873.15,West Bengal,Credit Card,Cancelled
+AMZ100227,2025-06-14,CUST1066,Business Strategy,Books,1,488.65,10,439.79,Haryana,Debit Card,Delivered
+AMZ100228,2025-06-15,CUST1054,Jeans,Clothing,2,2949.69,0,5899.38,Rajasthan,Net Banking,Delivered
+AMZ100229,2025-06-16,CUST1134,USB Cable,Electronics,4,4169.76,0,16679.04,Tamil Nadu,Cash on Delivery,Delivered
+AMZ100230,2025-06-17,CUST1012,Shampoo,Beauty,4,467.64,15,1589.98,Maharashtra,Credit Card,Delivered
+AMZ100231,2025-06-17,CUST1031,Body Lotion,Beauty,2,1677.97,10,3020.35,Delhi,Cash on Delivery,Shipped
+AMZ100232,2025-06-18,CUST1056,Air Fryer,Home & Kitchen,2,3036.46,5,5769.27,Tamil Nadu,Debit Card,Delivered
+AMZ100233,2025-06-19,CUST1007,Face Wash,Beauty,4,862.7,10,3105.72,Rajasthan,Net Banking,Delivered
+AMZ100234,2025-06-19,CUST1124,USB Cable,Electronics,4,2658.15,15,9037.71,Karnataka,Credit Card,Delivered
+AMZ100235,2025-06-20,CUST1014,Jacket,Clothing,3,1540.05,15,3927.13,Uttar Pradesh,Cash on Delivery,Delivered
+AMZ100236,2025-06-21,CUST1079,Shampoo,Beauty,3,1133.66,25,2550.73,Gujarat,Credit Card,Delivered
+AMZ100237,2025-06-22,CUST1082,Face Wash,Beauty,5,178.48,5,847.78,Gujarat,Cash on Delivery,Delivered
+AMZ100238,2025-06-22,CUST1149,Bluetooth Speaker,Electronics,1,4519.29,30,3163.5,Maharashtra,Cash on Delivery,Delivered
+AMZ100239,2025-06-23,CUST1042,Jeans,Clothing,4,1154.78,5,4388.16,Gujarat,Credit Card,Cancelled
+AMZ100240,2025-06-24,CUST1060,Wireless Earbuds,Electronics,1,7559.8,5,7181.81,Rajasthan,Credit Card,Returned
+AMZ100241,2025-06-25,CUST1008,Jacket,Clothing,4,2375.32,5,9026.22,Karnataka,UPI,Delivered
+AMZ100242,2025-06-25,CUST1087,Jacket,Clothing,3,727.65,15,1855.51,Gujarat,Cash on Delivery,Delivered
+AMZ100243,2025-06-26,CUST1017,Python Programming,Books,5,992.24,10,4465.08,Gujarat,Net Banking,Shipped
+AMZ100244,2025-06-27,CUST1135,Mixer Grinder,Home & Kitchen,3,5831.81,10,15745.89,Delhi,Net Banking,Delivered
+AMZ100245,2025-06-27,CUST1038,Storage Box,Home & Kitchen,5,4046.74,5,19222.02,Rajasthan,UPI,Returned
+AMZ100246,2025-06-28,CUST1078,Electric Kettle,Home & Kitchen,1,1718.63,15,1460.84,Tamil Nadu,UPI,Returned
+AMZ100247,2025-06-29,CUST1002,Coffee Maker,Home & Kitchen,5,970.09,10,4365.41,Karnataka,Cash on Delivery,Delivered
+AMZ100248,2025-06-30,CUST1146,Jeans,Clothing,3,535.58,0,1606.74,Uttar Pradesh,UPI,Delivered
+AMZ100249,2025-06-30,CUST1032,Business Strategy,Books,2,793.59,25,1190.38,Delhi,UPI,Delivered
+AMZ100250,2025-07-01,CUST1018,Data Analytics,Books,1,421.35,30,294.95,Gujarat,Cash on Delivery,Delivered
+AMZ100251,2025-07-02,CUST1029,Hoodie,Clothing,3,1234.93,15,3149.07,Haryana,Credit Card,Delivered
+AMZ100252,2025-07-03,CUST1088,Hoodie,Clothing,2,1061.89,10,1911.4,Karnataka,Debit Card,Shipped
+AMZ100253,2025-07-03,CUST1039,Bluetooth Speaker,Electronics,3,1467.08,25,3300.93,Tamil Nadu,Cash on Delivery,Delivered
+AMZ100254,2025-07-04,CUST1132,Coffee Maker,Home & Kitchen,1,4514.84,10,4063.36,West Bengal,Debit Card,Delivered
+AMZ100255,2025-07-05,CUST1128,Coffee Maker,Home & Kitchen,3,2037.84,20,4890.82,Uttar Pradesh,Debit Card,Delivered
+AMZ100256,2025-07-06,CUST1090,USB Cable,Electronics,1,4567.54,25,3425.66,Telangana,Net Banking,Shipped
+AMZ100257,2025-07-06,CUST1144,Smart Watch,Electronics,5,3133.14,10,14099.13,Delhi,Debit Card,Returned
+AMZ100258,2025-07-07,CUST1037,Jacket,Clothing,4,2638.42,25,7915.26,Karnataka,Cash on Delivery,Delivered
+AMZ100259,2025-07-08,CUST1020,Shampoo,Beauty,4,576.1,20,1843.52,Rajasthan,Net Banking,Delivered
+AMZ100260,2025-07-08,CUST1120,Self Help Book,Books,2,739.56,15,1257.25,West Bengal,Credit Card,Delivered
+AMZ100261,2025-07-09,CUST1110,Business Strategy,Books,4,488.21,30,1366.99,Delhi,Cash on Delivery,Shipped
+AMZ100262,2025-07-10,CUST1094,Storage Box,Home & Kitchen,4,3224.3,20,10317.76,Uttar Pradesh,UPI,Delivered
+AMZ100263,2025-07-11,CUST1047,Mixer Grinder,Home & Kitchen,1,3689.8,10,3320.82,Tamil Nadu,Net Banking,Delivered
+AMZ100264,2025-07-11,CUST1143,Wireless Earbuds,Electronics,4,4120.48,30,11537.34,Karnataka,Net Banking,Delivered
+AMZ100265,2025-07-12,CUST1138,Smart Watch,Electronics,5,1720.47,20,6881.88,Haryana,Debit Card,Delivered
+AMZ100266,2025-07-13,CUST1147,USB Cable,Electronics,1,7458.05,10,6712.25,Telangana,Debit Card,Delivered
+AMZ100267,2025-07-14,CUST1049,Self Help Book,Books,5,634.82,15,2697.98,Gujarat,Credit Card,Returned
+AMZ100268,2025-07-14,CUST1129,Jeans,Clothing,4,554.51,30,1552.63,West Bengal,UPI,Delivered
+AMZ100269,2025-07-15,CUST1084,Power Bank,Electronics,4,1342.23,30,3758.24,West Bengal,UPI,Returned
+AMZ100270,2025-07-16,CUST1014,Jeans,Clothing,4,1254.73,30,3513.24,West Bengal,Credit Card,Delivered
+AMZ100271,2025-07-16,CUST1045,Air Fryer,Home & Kitchen,5,1791.8,0,8959.0,Maharashtra,Debit Card,Delivered
+AMZ100272,2025-07-17,CUST1007,Electric Kettle,Home & Kitchen,1,2239.04,5,2127.09,Karnataka,Credit Card,Shipped
+AMZ100273,2025-07-18,CUST1120,Business Strategy,Books,5,204.87,15,870.7,Tamil Nadu,Cash on Delivery,Returned
+AMZ100274,2025-07-19,CUST1049,Storage Box,Home & Kitchen,3,4419.65,20,10607.16,Delhi,Debit Card,Returned
+AMZ100275,2025-07-19,CUST1117,T-Shirt,Clothing,5,753.7,5,3580.08,Maharashtra,Credit Card,Delivered
+AMZ100276,2025-07-20,CUST1043,Wireless Earbuds,Electronics,5,2051.05,15,8716.96,Tamil Nadu,UPI,Delivered
+AMZ100277,2025-07-21,CUST1022,Air Fryer,Home & Kitchen,2,1203.2,5,2286.08,Tamil Nadu,Credit Card,Delivered
+AMZ100278,2025-07-22,CUST1059,Self Help Book,Books,4,215.39,25,646.17,Telangana,Debit Card,Delivered
+AMZ100279,2025-07-22,CUST1110,USB Cable,Electronics,4,4495.33,15,15284.12,Maharashtra,Cash on Delivery,Delivered
+AMZ100280,2025-07-23,CUST1028,Sports Shoes,Clothing,3,3334.58,5,9503.55,Telangana,UPI,Delivered
+AMZ100281,2025-07-24,CUST1006,Bluetooth Speaker,Electronics,4,4448.0,15,15123.2,Uttar Pradesh,Net Banking,Delivered
+AMZ100282,2025-07-24,CUST1011,Data Analytics,Books,3,964.39,10,2603.85,West Bengal,Net Banking,Delivered
+AMZ100283,2025-07-25,CUST1072,Sports Shoes,Clothing,1,2190.54,20,1752.43,Uttar Pradesh,UPI,Delivered
+AMZ100284,2025-07-26,CUST1130,Coffee Maker,Home & Kitchen,4,4251.42,15,14454.83,Uttar Pradesh,Debit Card,Delivered
+AMZ100285,2025-07-27,CUST1129,Data Analytics,Books,3,1182.7,0,3548.1,Uttar Pradesh,Cash on Delivery,Shipped
+AMZ100286,2025-07-27,CUST1019,Self Help Book,Books,4,988.52,25,2965.56,Tamil Nadu,Net Banking,Shipped
+AMZ100287,2025-07-28,CUST1004,USB Cable,Electronics,5,5442.98,20,21771.92,Karnataka,Credit Card,Delivered
+AMZ100288,2025-07-29,CUST1025,Self Help Book,Books,1,247.68,15,210.53,Maharashtra,Credit Card,Delivered
+AMZ100289,2025-07-30,CUST1116,Body Lotion,Beauty,5,941.58,0,4707.9,Karnataka,Credit Card,Delivered
+AMZ100290,2025-07-30,CUST1108,Sports Shoes,Clothing,1,1860.62,30,1302.43,Tamil Nadu,Cash on Delivery,Delivered
+AMZ100291,2025-07-31,CUST1034,Business Strategy,Books,4,701.71,20,2245.47,Tamil Nadu,Debit Card,Delivered
+AMZ100292,2025-08-01,CUST1017,Electric Kettle,Home & Kitchen,1,2754.16,25,2065.62,Gujarat,Net Banking,Delivered
+AMZ100293,2025-08-02,CUST1066,Machine Learning,Books,1,282.58,5,268.45,Delhi,Net Banking,Delivered
+AMZ100294,2025-08-02,CUST1087,Power Bank,Electronics,4,7936.42,30,22221.98,Delhi,Net Banking,Cancelled
+AMZ100295,2025-08-03,CUST1142,Body Lotion,Beauty,1,864.27,25,648.2,Maharashtra,Net Banking,Delivered
+AMZ100296,2025-08-04,CUST1115,Bluetooth Speaker,Electronics,4,5420.38,5,20597.44,Rajasthan,Debit Card,Delivered
+AMZ100297,2025-08-04,CUST1142,Machine Learning,Books,2,619.41,25,929.12,Maharashtra,Cash on Delivery,Delivered
+AMZ100298,2025-08-05,CUST1088,Machine Learning,Books,3,593.68,0,1781.04,Telangana,UPI,Delivered
+AMZ100299,2025-08-06,CUST1071,Machine Learning,Books,2,884.28,15,1503.28,Tamil Nadu,Debit Card,Delivered
+AMZ100300,2025-08-07,CUST1120,Power Bank,Electronics,3,7020.2,25,15795.45,Karnataka,Cash on Delivery,Delivered
+AMZ100301,2025-08-07,CUST1142,Wireless Earbuds,Electronics,1,3909.51,0,3909.51,Gujarat,Debit Card,Delivered
+AMZ100302,2025-08-08,CUST1105,Power Bank,Electronics,3,7252.29,5,20669.03,Karnataka,UPI,Returned
+AMZ100303,2025-08-09,CUST1050,Face Wash,Beauty,4,1519.6,25,4558.8,Gujarat,Cash on Delivery,Delivered
+AMZ100304,2025-08-10,CUST1137,Jacket,Clothing,3,1913.96,20,4593.5,Maharashtra,Debit Card,Shipped
+AMZ100305,2025-08-10,CUST1047,USB Cable,Electronics,4,7312.21,25,21936.63,Tamil Nadu,Debit Card,Cancelled
+AMZ100306,2025-08-11,CUST1132,Hair Serum,Beauty,3,1196.33,0,3588.99,Uttar Pradesh,Net Banking,Delivered
+AMZ100307,2025-08-12,CUST1091,Jacket,Clothing,3,2421.9,5,6902.42,Uttar Pradesh,UPI,Delivered
+AMZ100308,2025-08-12,CUST1027,Smart Watch,Electronics,1,606.2,25,454.65,West Bengal,Debit Card,Delivered
+AMZ100309,2025-08-13,CUST1142,Wireless Earbuds,Electronics,5,3941.88,10,17738.46,Delhi,Cash on Delivery,Delivered
+AMZ100310,2025-08-14,CUST1113,USB Cable,Electronics,5,342.39,25,1283.96,West Bengal,Debit Card,Cancelled
+AMZ100311,2025-08-15,CUST1106,Smart Watch,Electronics,5,3676.75,25,13787.81,Karnataka,UPI,Delivered
+AMZ100312,2025-08-15,CUST1051,Face Wash,Beauty,1,2072.79,20,1658.23,Uttar Pradesh,UPI,Delivered
+AMZ100313,2025-08-16,CUST1045,Machine Learning,Books,3,288.06,25,648.14,Rajasthan,Net Banking,Shipped
+AMZ100314,2025-08-17,CUST1045,Hair Serum,Beauty,5,1578.58,0,7892.9,Telangana,Net Banking,Shipped
+AMZ100315,2025-08-18,CUST1084,Bluetooth Speaker,Electronics,5,6687.82,0,33439.1,Haryana,Credit Card,Delivered
+AMZ100316,2025-08-18,CUST1084,Power Bank,Electronics,2,1010.59,30,1414.83,Rajasthan,UPI,Delivered
+AMZ100317,2025-08-19,CUST1051,Python Programming,Books,2,852.0,0,1704.0,Telangana,Credit Card,Delivered
+AMZ100318,2025-08-20,CUST1117,Wireless Earbuds,Electronics,4,1623.23,25,4869.69,Haryana,Cash on Delivery,Delivered
+AMZ100319,2025-08-20,CUST1065,Air Fryer,Home & Kitchen,1,2676.7,10,2409.03,Uttar Pradesh,Cash on Delivery,Delivered
+AMZ100320,2025-08-21,CUST1023,Hair Serum,Beauty,1,657.72,0,657.72,West Bengal,UPI,Delivered
+AMZ100321,2025-08-22,CUST1119,Body Lotion,Beauty,2,1099.16,20,1758.66,Tamil Nadu,Cash on Delivery,Cancelled
+AMZ100322,2025-08-23,CUST1079,Sports Shoes,Clothing,2,1591.14,10,2864.05,Tamil Nadu,Debit Card,Delivered
+AMZ100323,2025-08-23,CUST1034,Electric Kettle,Home & Kitchen,1,407.67,15,346.52,West Bengal,Net Banking,Delivered
+AMZ100324,2025-08-24,CUST1019,Jacket,Clothing,1,1472.22,15,1251.39,Telangana,Net Banking,Delivered
+AMZ100325,2025-08-25,CUST1113,Machine Learning,Books,3,580.11,0,1740.33,Karnataka,Cash on Delivery,Delivered
+AMZ100326,2025-08-26,CUST1109,Sports Shoes,Clothing,1,726.3,0,726.3,Haryana,Cash on Delivery,Delivered
+AMZ100327,2025-08-26,CUST1107,Machine Learning,Books,3,292.58,5,833.85,Telangana,Debit Card,Delivered
+AMZ100328,2025-08-27,CUST1122,Self Help Book,Books,5,453.71,20,1814.84,Gujarat,Credit Card,Delivered
+AMZ100329,2025-08-28,CUST1029,Business Strategy,Books,2,1018.04,0,2036.08,Maharashtra,UPI,Delivered
+AMZ100330,2025-08-28,CUST1109,Jacket,Clothing,5,1881.42,20,7525.68,Karnataka,Cash on Delivery,Shipped
+AMZ100331,2025-08-29,CUST1051,Machine Learning,Books,2,1018.16,20,1629.06,Telangana,UPI,Delivered
+AMZ100332,2025-08-30,CUST1129,Jacket,Clothing,4,2975.13,15,10115.44,West Bengal,Cash on Delivery,Delivered
+AMZ100333,2025-08-31,CUST1099,Electric Kettle,Home & Kitchen,4,2560.23,0,10240.92,Haryana,UPI,Shipped
+AMZ100334,2025-08-31,CUST1145,Self Help Book,Books,5,305.38,20,1221.52,Gujarat,Net Banking,Cancelled
+AMZ100335,2025-09-01,CUST1047,Self Help Book,Books,2,908.25,20,1453.2,Karnataka,Cash on Delivery,Shipped
+AMZ100336,2025-09-02,CUST1046,Jacket,Clothing,1,2510.34,0,2510.34,Telangana,Net Banking,Returned
+AMZ100337,2025-09-03,CUST1052,Machine Learning,Books,2,1180.04,15,2006.07,Karnataka,Credit Card,Delivered
+AMZ100338,2025-09-03,CUST1082,Python Programming,Books,3,686.84,0,2060.52,Delhi,Net Banking,Shipped
+AMZ100339,2025-09-04,CUST1113,Python Programming,Books,4,153.33,0,613.32,Rajasthan,Debit Card,Delivered
+AMZ100340,2025-09-05,CUST1031,Machine Learning,Books,5,685.95,25,2572.31,Uttar Pradesh,Credit Card,Delivered
+AMZ100341,2025-09-06,CUST1064,Body Lotion,Beauty,3,1777.45,5,5065.73,Gujarat,Net Banking,Shipped
+AMZ100342,2025-09-06,CUST1113,Python Programming,Books,3,1197.71,5,3413.47,West Bengal,Debit Card,Shipped
+AMZ100343,2025-09-07,CUST1136,USB Cable,Electronics,1,831.53,20,665.22,Gujarat,Net Banking,Delivered
+AMZ100344,2025-09-08,CUST1009,Power Bank,Electronics,3,5024.75,30,10551.98,Haryana,Net Banking,Delivered
+AMZ100345,2025-09-08,CUST1034,Machine Learning,Books,3,813.69,20,1952.86,Delhi,Debit Card,Cancelled
+AMZ100346,2025-09-09,CUST1066,Air Fryer,Home & Kitchen,2,4818.46,25,7227.69,Haryana,Credit Card,Delivered
+AMZ100347,2025-09-10,CUST1120,Jeans,Clothing,3,2890.8,25,6504.3,Uttar Pradesh,Debit Card,Delivered
+AMZ100348,2025-09-11,CUST1013,Face Wash,Beauty,1,1655.12,20,1324.1,Gujarat,Debit Card,Delivered
+AMZ100349,2025-09-11,CUST1074,Wireless Earbuds,Electronics,1,5842.39,25,4381.79,Telangana,Net Banking,Delivered
+AMZ100350,2025-09-12,CUST1110,Sports Shoes,Clothing,2,1149.99,15,1954.98,Maharashtra,Cash on Delivery,Shipped
+AMZ100351,2025-09-13,CUST1012,Jacket,Clothing,3,2803.57,5,7990.17,Uttar Pradesh,Credit Card,Delivered
+AMZ100352,2025-09-14,CUST1093,Electric Kettle,Home & Kitchen,1,4554.71,30,3188.3,Telangana,Credit Card,Delivered
+AMZ100353,2025-09-14,CUST1121,Smart Watch,Electronics,1,2920.85,15,2482.72,Tamil Nadu,UPI,Delivered
+AMZ100354,2025-09-15,CUST1082,Bluetooth Speaker,Electronics,2,2712.78,15,4611.73,Delhi,Cash on Delivery,Delivered
+AMZ100355,2025-09-16,CUST1060,Hoodie,Clothing,5,759.67,30,2658.84,Tamil Nadu,Credit Card,Delivered
+AMZ100356,2025-09-16,CUST1024,Hair Serum,Beauty,3,1716.01,0,5148.03,Rajasthan,Net Banking,Delivered
+AMZ100357,2025-09-17,CUST1037,USB Cable,Electronics,4,6320.04,15,21488.14,Telangana,UPI,Delivered
+AMZ100358,2025-09-18,CUST1105,T-Shirt,Clothing,3,1818.87,5,5183.78,Uttar Pradesh,UPI,Delivered
+AMZ100359,2025-09-19,CUST1073,Hair Serum,Beauty,4,2148.32,0,8593.28,Karnataka,Debit Card,Shipped
+AMZ100360,2025-09-19,CUST1137,Power Bank,Electronics,5,6105.98,20,24423.92,West Bengal,Net Banking,Shipped
+AMZ100361,2025-09-20,CUST1065,Sports Shoes,Clothing,4,1624.91,25,4874.73,Maharashtra,Cash on Delivery,Delivered
+AMZ100362,2025-09-21,CUST1138,Self Help Book,Books,1,1014.47,25,760.85,Gujarat,Net Banking,Delivered
+AMZ100363,2025-09-22,CUST1081,Storage Box,Home & Kitchen,5,5488.65,5,26071.09,Maharashtra,Credit Card,Delivered
+AMZ100364,2025-09-22,CUST1122,Python Programming,Books,4,774.89,20,2479.65,Telangana,UPI,Delivered
+AMZ100365,2025-09-23,CUST1134,T-Shirt,Clothing,4,3425.64,10,12332.3,Uttar Pradesh,Cash on Delivery,Delivered
+AMZ100366,2025-09-24,CUST1117,Mixer Grinder,Home & Kitchen,1,2387.5,10,2148.75,Maharashtra,Cash on Delivery,Returned
+AMZ100367,2025-09-24,CUST1045,Python Programming,Books,3,1021.25,30,2144.63,Karnataka,Debit Card,Delivered
+AMZ100368,2025-09-25,CUST1079,Self Help Book,Books,1,1134.25,5,1077.54,Uttar Pradesh,Net Banking,Delivered
+AMZ100369,2025-09-26,CUST1075,Air Fryer,Home & Kitchen,5,3301.74,15,14032.4,Karnataka,UPI,Delivered
+AMZ100370,2025-09-27,CUST1138,Mixer Grinder,Home & Kitchen,2,5402.43,0,10804.86,Delhi,Debit Card,Returned
+AMZ100371,2025-09-27,CUST1052,Sports Shoes,Clothing,3,1205.71,0,3617.13,Karnataka,Net Banking,Delivered
+AMZ100372,2025-09-28,CUST1084,Smart Watch,Electronics,2,1434.23,20,2294.77,Maharashtra,UPI,Delivered
+AMZ100373,2025-09-29,CUST1122,Smart Watch,Electronics,3,6160.38,20,14784.91,Gujarat,Cash on Delivery,Delivered
+AMZ100374,2025-09-30,CUST1006,Coffee Maker,Home & Kitchen,5,2886.94,10,12991.23,West Bengal,Net Banking,Cancelled
+AMZ100375,2025-09-30,CUST1050,T-Shirt,Clothing,1,3441.7,20,2753.36,Karnataka,UPI,Delivered
+AMZ100376,2025-10-01,CUST1076,Business Strategy,Books,3,1180.2,0,3540.6,Gujarat,UPI,Cancelled
+AMZ100377,2025-10-02,CUST1059,Coffee Maker,Home & Kitchen,4,5019.0,20,16060.8,Haryana,UPI,Returned
+AMZ100378,2025-10-03,CUST1106,Shampoo,Beauty,2,1929.68,20,3087.49,West Bengal,Net Banking,Delivered
+AMZ100379,2025-10-03,CUST1086,Bluetooth Speaker,Electronics,1,1552.79,5,1475.15,Karnataka,Net Banking,Delivered
+AMZ100380,2025-10-04,CUST1104,Mixer Grinder,Home & Kitchen,5,2417.67,15,10275.1,Haryana,Debit Card,Delivered
+AMZ100381,2025-10-05,CUST1010,Python Programming,Books,5,654.93,20,2619.72,Maharashtra,UPI,Delivered
+AMZ100382,2025-10-05,CUST1093,Data Analytics,Books,3,669.41,0,2008.23,Uttar Pradesh,UPI,Delivered
+AMZ100383,2025-10-06,CUST1091,Jacket,Clothing,3,578.88,30,1215.65,Telangana,UPI,Shipped
+AMZ100384,2025-10-07,CUST1068,Jacket,Clothing,4,2178.91,5,8279.86,Rajasthan,Credit Card,Cancelled
+AMZ100385,2025-10-08,CUST1059,Storage Box,Home & Kitchen,4,835.37,5,3174.41,Tamil Nadu,UPI,Delivered
+AMZ100386,2025-10-08,CUST1068,Wireless Earbuds,Electronics,2,5532.53,0,11065.06,Gujarat,Debit Card,Delivered
+AMZ100387,2025-10-09,CUST1109,Body Lotion,Beauty,4,1933.12,10,6959.23,Uttar Pradesh,Credit Card,Cancelled
+AMZ100388,2025-10-10,CUST1116,Perfume,Beauty,2,2238.89,5,4253.89,West Bengal,UPI,Delivered
+AMZ100389,2025-10-11,CUST1129,T-Shirt,Clothing,3,613.92,30,1289.23,Delhi,Debit Card,Shipped
+AMZ100390,2025-10-11,CUST1004,Perfume,Beauty,2,1968.68,5,3740.49,Delhi,Credit Card,Cancelled
+AMZ100391,2025-10-12,CUST1062,Perfume,Beauty,5,238.29,25,893.59,Tamil Nadu,UPI,Delivered
+AMZ100392,2025-10-13,CUST1103,Jacket,Clothing,1,3416.54,30,2391.58,Karnataka,Cash on Delivery,Delivered
+AMZ100393,2025-10-13,CUST1141,Machine Learning,Books,4,1165.19,25,3495.57,Uttar Pradesh,Credit Card,Delivered
+AMZ100394,2025-10-14,CUST1126,Face Wash,Beauty,3,787.88,0,2363.64,Karnataka,Net Banking,Returned
+AMZ100395,2025-10-15,CUST1031,Hair Serum,Beauty,1,1044.62,30,731.23,Telangana,Credit Card,Delivered
+AMZ100396,2025-10-16,CUST1017,Air Fryer,Home & Kitchen,1,5725.28,5,5439.02,Maharashtra,Net Banking,Delivered
+AMZ100397,2025-10-16,CUST1051,Self Help Book,Books,5,257.64,0,1288.2,Maharashtra,UPI,Returned
+AMZ100398,2025-10-17,CUST1126,Electric Kettle,Home & Kitchen,1,951.68,5,904.1,Tamil Nadu,UPI,Delivered
+AMZ100399,2025-10-18,CUST1084,USB Cable,Electronics,1,2959.13,25,2219.35,Maharashtra,Cash on Delivery,Cancelled
+AMZ100400,2025-10-19,CUST1081,Power Bank,Electronics,5,7592.6,0,37963.0,Delhi,Credit Card,Delivered
+AMZ100401,2025-10-19,CUST1078,Jeans,Clothing,1,478.1,15,406.38,Telangana,UPI,Returned
+AMZ100402,2025-10-20,CUST1121,Perfume,Beauty,3,1327.56,25,2987.01,Rajasthan,UPI,Delivered
+AMZ100403,2025-10-21,CUST1013,Face Wash,Beauty,5,1838.37,25,6893.89,Delhi,Debit Card,Delivered
+AMZ100404,2025-10-21,CUST1002,Machine Learning,Books,2,999.23,30,1398.92,West Bengal,Debit Card,Delivered
+AMZ100405,2025-10-22,CUST1072,Data Analytics,Books,3,809.39,15,2063.94,Rajasthan,UPI,Delivered
+AMZ100406,2025-10-23,CUST1134,Body Lotion,Beauty,5,979.45,0,4897.25,Rajasthan,Cash on Delivery,Shipped
+AMZ100407,2025-10-24,CUST1019,Body Lotion,Beauty,1,821.53,0,821.53,Karnataka,Cash on Delivery,Delivered
+AMZ100408,2025-10-24,CUST1079,T-Shirt,Clothing,5,2833.07,30,9915.75,Uttar Pradesh,Debit Card,Shipped
+AMZ100409,2025-10-25,CUST1105,Perfume,Beauty,5,914.35,30,3200.23,Tamil Nadu,Credit Card,Delivered
+AMZ100410,2025-10-26,CUST1062,Air Fryer,Home & Kitchen,2,5831.39,20,9330.22,Tamil Nadu,Cash on Delivery,Delivered
+AMZ100411,2025-10-27,CUST1071,T-Shirt,Clothing,1,1474.22,15,1253.09,Delhi,Credit Card,Delivered
+AMZ100412,2025-10-27,CUST1022,Data Analytics,Books,4,727.09,25,2181.27,Telangana,Debit Card,Delivered
+AMZ100413,2025-10-28,CUST1148,Self Help Book,Books,4,462.16,25,1386.48,Delhi,Net Banking,Delivered
+AMZ100414,2025-10-29,CUST1027,Storage Box,Home & Kitchen,2,4296.81,25,6445.21,Telangana,UPI,Delivered
+AMZ100415,2025-10-29,CUST1065,Bluetooth Speaker,Electronics,4,2221.34,5,8441.09,Delhi,Credit Card,Delivered
+AMZ100416,2025-10-30,CUST1022,Body Lotion,Beauty,3,2225.04,10,6007.61,Maharashtra,Credit Card,Delivered
+AMZ100417,2025-10-31,CUST1007,Perfume,Beauty,1,186.18,15,158.25,Rajasthan,UPI,Delivered
+AMZ100418,2025-11-01,CUST1106,Smart Watch,Electronics,4,5888.09,25,17664.27,Karnataka,UPI,Delivered
+AMZ100419,2025-11-01,CUST1127,Data Analytics,Books,3,1084.56,20,2602.94,Tamil Nadu,Net Banking,Cancelled
+AMZ100420,2025-11-02,CUST1147,Jacket,Clothing,3,2642.69,5,7531.67,West Bengal,Net Banking,Delivered
+AMZ100421,2025-11-03,CUST1039,Wireless Earbuds,Electronics,2,5696.68,20,9114.69,Rajasthan,Cash on Delivery,Cancelled
+AMZ100422,2025-11-04,CUST1034,T-Shirt,Clothing,1,449.02,10,404.12,West Bengal,Debit Card,Delivered
+AMZ100423,2025-11-04,CUST1094,Data Analytics,Books,1,856.52,5,813.69,Uttar Pradesh,Credit Card,Cancelled
+AMZ100424,2025-11-05,CUST1131,Business Strategy,Books,3,447.47,25,1006.81,Telangana,UPI,Delivered
+AMZ100425,2025-11-06,CUST1134,Machine Learning,Books,2,598.87,20,958.19,Tamil Nadu,UPI,Cancelled
+AMZ100426,2025-11-07,CUST1085,USB Cable,Electronics,1,569.56,10,512.6,Haryana,Cash on Delivery,Cancelled
+AMZ100427,2025-11-07,CUST1107,Business Strategy,Books,2,674.4,5,1281.36,Gujarat,Net Banking,Delivered
+AMZ100428,2025-11-08,CUST1135,Data Analytics,Books,1,361.15,25,270.86,Karnataka,Net Banking,Delivered
+AMZ100429,2025-11-09,CUST1038,Bluetooth Speaker,Electronics,2,3447.58,25,5171.37,Gujarat,Cash on Delivery,Delivered
+AMZ100430,2025-11-09,CUST1109,Mixer Grinder,Home & Kitchen,5,4543.97,10,20447.87,Maharashtra,Debit Card,Delivered
+AMZ100431,2025-11-10,CUST1056,Face Wash,Beauty,4,2322.72,10,8361.79,Telangana,UPI,Delivered
+AMZ100432,2025-11-11,CUST1032,Mixer Grinder,Home & Kitchen,1,5011.67,25,3758.75,Uttar Pradesh,Cash on Delivery,Delivered
+AMZ100433,2025-11-12,CUST1113,Air Fryer,Home & Kitchen,2,1811.12,0,3622.24,Gujarat,Cash on Delivery,Delivered
+AMZ100434,2025-11-12,CUST1118,Self Help Book,Books,3,516.33,0,1548.99,Gujarat,Credit Card,Cancelled
+AMZ100435,2025-11-13,CUST1029,Hoodie,Clothing,1,441.08,0,441.08,Gujarat,Cash on Delivery,Shipped
+AMZ100436,2025-11-14,CUST1134,Jacket,Clothing,1,2695.94,20,2156.75,Haryana,UPI,Delivered
+AMZ100437,2025-11-15,CUST1115,Data Analytics,Books,3,403.61,5,1150.29,Maharashtra,Credit Card,Delivered
+AMZ100438,2025-11-15,CUST1072,Hoodie,Clothing,3,1440.59,25,3241.33,Tamil Nadu,UPI,Delivered
+AMZ100439,2025-11-16,CUST1098,Machine Learning,Books,2,582.46,5,1106.67,Delhi,Cash on Delivery,Cancelled
+AMZ100440,2025-11-17,CUST1064,Storage Box,Home & Kitchen,5,4255.61,20,17022.44,Uttar Pradesh,Credit Card,Delivered
+AMZ100441,2025-11-17,CUST1058,Hair Serum,Beauty,2,2254.84,30,3156.78,Rajasthan,Cash on Delivery,Shipped
+AMZ100442,2025-11-18,CUST1029,Bluetooth Speaker,Electronics,1,5484.0,10,4935.6,Gujarat,Debit Card,Delivered
+AMZ100443,2025-11-19,CUST1093,T-Shirt,Clothing,4,2561.55,0,10246.2,Tamil Nadu,UPI,Delivered
+AMZ100444,2025-11-20,CUST1015,Python Programming,Books,5,342.61,5,1627.4,Delhi,Debit Card,Delivered
+AMZ100445,2025-11-20,CUST1136,Smart Watch,Electronics,3,2462.79,5,7018.95,Karnataka,Net Banking,Delivered
+AMZ100446,2025-11-21,CUST1082,Sports Shoes,Clothing,4,2409.79,20,7711.33,Haryana,Cash on Delivery,Shipped
+AMZ100447,2025-11-22,CUST1083,Jacket,Clothing,3,532.8,10,1438.56,Delhi,Debit Card,Delivered
+AMZ100448,2025-11-23,CUST1107,Hoodie,Clothing,4,2640.49,5,10033.86,Haryana,UPI,Delivered
+AMZ100449,2025-11-23,CUST1136,Jeans,Clothing,5,721.4,0,3607.0,Tamil Nadu,Credit Card,Delivered
+AMZ100450,2025-11-24,CUST1044,Shampoo,Beauty,4,479.76,20,1535.23,Uttar Pradesh,Net Banking,Delivered
+AMZ100451,2025-11-25,CUST1131,Jacket,Clothing,2,3215.51,30,4501.71,Gujarat,Credit Card,Cancelled
+AMZ100452,2025-11-25,CUST1013,Hair Serum,Beauty,2,871.23,20,1393.97,Karnataka,Debit Card,Delivered
+AMZ100453,2025-11-26,CUST1138,Body Lotion,Beauty,2,1148.4,15,1952.28,Rajasthan,Credit Card,Delivered
+AMZ100454,2025-11-27,CUST1113,Hoodie,Clothing,2,1797.41,25,2696.12,Karnataka,UPI,Delivered
+AMZ100455,2025-11-28,CUST1149,Self Help Book,Books,1,705.16,15,599.39,Telangana,Cash on Delivery,Delivered
+AMZ100456,2025-11-28,CUST1070,Storage Box,Home & Kitchen,4,2903.76,30,8130.53,West Bengal,Net Banking,Shipped
+AMZ100457,2025-11-29,CUST1063,Sports Shoes,Clothing,1,1740.27,0,1740.27,Karnataka,Cash on Delivery,Cancelled
+AMZ100458,2025-11-30,CUST1134,Self Help Book,Books,4,190.93,5,725.53,Tamil Nadu,Debit Card,Delivered
+AMZ100459,2025-12-01,CUST1125,Hair Serum,Beauty,2,2135.45,10,3843.81,Karnataka,Debit Card,Returned
+AMZ100460,2025-12-01,CUST1109,Self Help Book,Books,3,997.0,5,2841.45,Delhi,Cash on Delivery,Delivered
+AMZ100461,2025-12-02,CUST1048,Business Strategy,Books,3,528.45,10,1426.81,Gujarat,Debit Card,Delivered
+AMZ100462,2025-12-03,CUST1099,Air Fryer,Home & Kitchen,4,473.89,30,1326.89,Delhi,Cash on Delivery,Cancelled
+AMZ100463,2025-12-04,CUST1127,Electric Kettle,Home & Kitchen,1,648.64,20,518.91,Delhi,Debit Card,Delivered
+AMZ100464,2025-12-04,CUST1087,Body Lotion,Beauty,1,687.86,10,619.07,West Bengal,Debit Card,Returned
+AMZ100465,2025-12-05,CUST1012,Jacket,Clothing,3,1854.78,20,4451.47,Haryana,Net Banking,Cancelled
+AMZ100466,2025-12-06,CUST1146,Mixer Grinder,Home & Kitchen,1,3148.02,10,2833.22,Uttar Pradesh,Credit Card,Delivered
+AMZ100467,2025-12-06,CUST1059,Self Help Book,Books,4,675.38,0,2701.52,Tamil Nadu,UPI,Delivered
+AMZ100468,2025-12-07,CUST1150,Python Programming,Books,4,584.52,15,1987.37,Karnataka,Credit Card,Delivered
+AMZ100469,2025-12-08,CUST1119,Shampoo,Beauty,4,1760.68,0,7042.72,West Bengal,Net Banking,Returned
+AMZ100470,2025-12-09,CUST1066,Business Strategy,Books,2,571.98,20,915.17,Gujarat,UPI,Delivered
+AMZ100471,2025-12-09,CUST1150,Jeans,Clothing,3,2237.8,10,6042.06,Maharashtra,Cash on Delivery,Delivered
+AMZ100472,2025-12-10,CUST1062,Power Bank,Electronics,4,2196.4,25,6589.2,Uttar Pradesh,Cash on Delivery,Returned
+AMZ100473,2025-12-11,CUST1037,Self Help Book,Books,1,1197.1,15,1017.54,Telangana,UPI,Delivered
+AMZ100474,2025-12-12,CUST1119,USB Cable,Electronics,4,2975.8,20,9522.56,Rajasthan,UPI,Cancelled
+AMZ100475,2025-12-12,CUST1108,Body Lotion,Beauty,3,2005.11,30,4210.73,Telangana,Credit Card,Delivered
+AMZ100476,2025-12-13,CUST1131,Coffee Maker,Home & Kitchen,4,2771.13,15,9421.84,Gujarat,UPI,Returned
+AMZ100477,2025-12-14,CUST1138,Hoodie,Clothing,5,1120.77,15,4763.27,Uttar Pradesh,Net Banking,Delivered
+AMZ100478,2025-12-14,CUST1004,Hair Serum,Beauty,4,644.69,25,1934.07,Haryana,Credit Card,Shipped
+AMZ100479,2025-12-15,CUST1128,Business Strategy,Books,5,652.42,5,3099.0,West Bengal,Debit Card,Delivered
+AMZ100480,2025-12-16,CUST1057,T-Shirt,Clothing,1,1824.71,30,1277.3,Uttar Pradesh,Credit Card,Delivered
+AMZ100481,2025-12-17,CUST1115,Air Fryer,Home & Kitchen,5,2245.61,5,10666.65,West Bengal,UPI,Cancelled
+AMZ100482,2025-12-17,CUST1082,Face Wash,Beauty,1,2359.99,5,2241.99,Tamil Nadu,Net Banking,Delivered
+AMZ100483,2025-12-18,CUST1144,Business Strategy,Books,1,1052.78,5,1000.14,Uttar Pradesh,Net Banking,Delivered
+AMZ100484,2025-12-19,CUST1077,Hair Serum,Beauty,1,2071.96,25,1553.97,Tamil Nadu,Net Banking,Delivered
+AMZ100485,2025-12-20,CUST1120,Sports Shoes,Clothing,1,2698.97,10,2429.07,Gujarat,Debit Card,Delivered
+AMZ100486,2025-12-20,CUST1072,Shampoo,Beauty,5,1505.04,30,5267.64,Tamil Nadu,Debit Card,Returned
+AMZ100487,2025-12-21,CUST1069,Business Strategy,Books,1,915.94,20,732.75,Maharashtra,UPI,Delivered
+AMZ100488,2025-12-22,CUST1132,Shampoo,Beauty,4,736.72,25,2210.16,Telangana,Credit Card,Delivered
+AMZ100489,2025-12-22,CUST1129,Jacket,Clothing,1,871.35,0,871.35,Rajasthan,Credit Card,Delivered
+AMZ100490,2025-12-23,CUST1013,Self Help Book,Books,3,400.05,10,1080.13,Uttar Pradesh,Cash on Delivery,Delivered
+AMZ100491,2025-12-24,CUST1145,USB Cable,Electronics,2,6155.27,30,8617.38,Uttar Pradesh,Cash on Delivery,Shipped
+AMZ100492,2025-12-25,CUST1149,Shampoo,Beauty,5,1734.84,25,6505.65,Uttar Pradesh,UPI,Delivered
+AMZ100493,2025-12-25,CUST1053,T-Shirt,Clothing,4,1980.55,30,5545.54,Uttar Pradesh,Net Banking,Delivered
+AMZ100494,2025-12-26,CUST1044,Power Bank,Electronics,1,6761.69,0,6761.69,Delhi,Debit Card,Delivered
+AMZ100495,2025-12-27,CUST1136,Power Bank,Electronics,1,6255.03,0,6255.03,West Bengal,Debit Card,Delivered
+AMZ100496,2025-12-28,CUST1103,Bluetooth Speaker,Electronics,2,3319.12,10,5974.42,Rajasthan,UPI,Delivered
+AMZ100497,2025-12-28,CUST1086,Hair Serum,Beauty,5,2112.4,25,7921.5,Haryana,Cash on Delivery,Shipped
+AMZ100498,2025-12-29,CUST1088,Python Programming,Books,1,396.15,10,356.53,Rajasthan,Cash on Delivery,Returned
+AMZ100499,2025-12-30,CUST1028,Business Strategy,Books,3,792.04,10,2138.51,Haryana,Cash on Delivery,Cancelled
+AMZ100500,2025-12-31,CUST1013,Jeans,Clothing,1,1273.01,5,1209.36,Maharashtra,Credit Card,Delivered
